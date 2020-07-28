@@ -28,15 +28,15 @@ This approach seems to fit for a quick kill, especially if we have data. Interes
 
 ### The Approach 
 
-1. Create a fully denormalized dataset to capture as many features(attributes) for each transaction. Include seemingly unrelated features like  zip code as well. 
+1. Create a fully denormalized dataset to capture as many features(attributes) as needed for each transaction. Include seemingly unrelated features like zip code as well. 
 2. Next, do an EDA to find out possible correlation between features and target outcome(whether the card sale actually had seen a breakage). Choose the right set of features to include in the model. 
-3. Apply a variety of algorithms that seem fit for the problem at hand, e.g. is this a clustering problem, categorization problem etc. The data scientist is well equipped to identify the best algorithms.
+3. Apply a variety of algorithms that seem fit for the problem at hand, e.g. is this a clustering problem, categorization problem etc. The data scientist will be well equipped to identify the best algorithms.
 4. The data engineer would then need to run multiple training runs for the models to tune hyper-parameters of the model.
-5. It appears that, with high quality of training data and readily available test data, a model accuracy of more than 90% could b possible. 
-6. Create the model, and serve it through a suitable model serving infrastructure. The model essentially will take input parameters like, today's date, card type, customer age, zip code, card value etc (these are the actual features that were chosen for the model) and will answer only two things - a) A boolean value indicating if there will be a breakage on this card. b) The confidence level of this prediction.
+5. It appears that, with high quality of training data and readily available test data, a model accuracy of more than 90% could be possible. 
+6. Create the model, and serve it through a suitable model serving infrastructure. The model essentially will take input parameters like, today's date, card type, customer age, zip code, card value etc (these are the actual features that were chosen for the model) and will answer only two things - a) A boolean value indicating if there will be a breakage on a specific card(plastic). b) The confidence level of this prediction.
 7. We would use these inferences that the model returns in our daily batch jobs to calculate predicted breakage and the need to send a notification to the customer.
-8. A robust pipeline to support continuous updates to the model on transaction data arriving everyday would make the model better over time. 
-9. Current available services on Amazon's public cloud, could help achieve quick successes.  
+8. A robust and automated pipeline to support continuous updates to the model in response to transaction data arriving everyday, would make the model just better over time. 
+9. Currently available services/tools on Amazon's public cloud, could help achieve quick successes.  
 
 ### Conclusion
 The Machine Learning approach seems to be very promising at this stage. This approach has already been commercialized by leading vendors in this field. The availability of self-labelled data would make unsupervised machine learning possible. The overall cost to develop a competitive, ready to ship product based on this approach appears to be less than USD 1M over 9 - 12 months. 

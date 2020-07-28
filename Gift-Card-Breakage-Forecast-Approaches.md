@@ -24,7 +24,7 @@ In essence, we could build a progressively complex model based purely on histori
 
 ## GC Breakage Forecast based on a Machine Learning model
 
-This approach seems to fit for a quick kill, especially if we have data. Interestingly, we do not have a labelling issue at all here. We know historically, which cards had a breakage - so data is essentially already labelled. Training data is thus readily available, thus removing the single biggest risk expense. This makes this approach attractive right off the bat. Again ML tools have become commodity and sophisticated algorithms are already available.
+This approach seems to fit for a quick kill, especially if we have data. Interestingly, we do not have a labelling issue at all here. We know historically, which cards had a breakage - so data is essentially already labelled. Training data is thus readily available, thus removing the single biggest risk and expense. This makes this approach attractive right off the bat. Again ML tools have become commodity and sophisticated algorithms are already available.
 
 ### The Approach 
 

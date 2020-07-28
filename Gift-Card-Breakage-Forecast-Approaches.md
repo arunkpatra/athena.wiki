@@ -17,10 +17,10 @@ Run a daily/weekly(or adhoc) batch job which looks at each card from the followi
 5. Next is demographics to which the card was sold. Younger customers may exhibit a different general behavior than middle aged or geriatric customers. What does the long term profiling of such demographics reveal. And in the batch run, we could give a weight W2 to this aspect (essentially customer profile).
 6. Next, consumer behavior also exists around the remaining un-redeemed value of a GC. We can give a weight W3 to this aspect.
 7. Similarly, a detailed secondary research into GC purchase and redemption sentiments and consumer behavior will most probably help surface out other key driving factors.
-8. The actual forecast engine then could factor in each of the above factors and come up with a probability number for breakage. And we can then perhaps, based on empirical thoughts, say that a 95% confidence level may safely say that the card has become 'remote' and have near zero chances of redemption. 
+8. The actual forecast engine then could factor in each of the above factors and come up with a probability number for breakage. And we can then, based on empirical thoughts, say that a 95% confidence level may safely say that the card has become 'remote' and have near zero chances of redemption. 
 
 ### Conclusion
-In essence, we could build a progressively complex model based purely on historical trends and statistical models. The actual control parameters of the fitted curve may be derived by looking at historical data probably with a good degree of success. But this will probably take quite some effort and adequate expertise in pure and applied statistics to arrive at a competitive breakage forecast model. The key approach here is purely statistical modeling.
+In essence, we could build a progressively complex model based purely on historical trends and statistical models. The actual control parameters of the fitted curve may be derived by looking at historical data with a good degree of success. But this would take quite some effort and adequate expertise in pure and applied statistics to arrive at a competitive breakage forecast model. The key approach here is purely statistical modeling.
 
 ## GC Breakage Forecast based on a Machine Learning model
 

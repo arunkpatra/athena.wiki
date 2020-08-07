@@ -1,6 +1,6 @@
 # Scaling Athena APIs
 
-Consider, the APIs are implemented as microservices; which would probably be a logical approach to start with. The requirements around those APIs would be:
+Consider, the APIs are implemented as microservices; which would probably be a logical approach to start with. Some of the requirements around those APIs are:
 
 1. Scalability: Number of concurrent users per second.
 2. Availability: The services must comply with agreed SLAs. 99.9 % availability seems to be reasonable.

@@ -4,7 +4,7 @@ While there are multiple technology options for the Data warehouse Athena uses, 
 
 ## Scale Considerations
 
-### Scaling the DW. 
+### Data Warehouse - Amazon Redshift 
 The GC business data is volume heavy, with data arriving into a DW from a variety of sources. The data volume could run into exabytes keeping in view historical data spanning more than a decade. Three kinds of interactions are anticipated with the DW.
 
 - Real time queries: These are primarily from some APIs that would serve real time requests, maybe for visualization purposes.
@@ -14,7 +14,7 @@ The GC business data is volume heavy, with data arriving into a DW from a variet
 In essence, heavy number crunching during certain hours of the day by data scientists, complex query execution in nightly batch cycles, and simplified queries serving the APIs, are all in the mix. We ought to calculate traffic volume and data volume correctly to do a capacity planning.
 
 
-### Scaling the APIs
+### REST APIs - Microservice
 Depending on how this platform is envisaged to serve customers, and number of such customers who want real time access to insights through APIs, one would need to scale the API layer, potentially thousands of requests per hour, or more as per needs. Elastic scalability of the microservices exposing the API endpoints is necessary.
 
 

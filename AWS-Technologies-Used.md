@@ -13,5 +13,7 @@ The technology stack indicated below is a good starting point. It also holds goo
 | SQL Query testing | JUnit, *DBUnit | A mix of JUnit assertions against test data in embedded DB|
 | Build Tool | Gradle | Build, test, package|
 | CI/CD | Travis CI | Hosted CI/CD tool|
+| Containerization | Docker | Create Docker images|
+| Container Orchestration | Kubernetes | For elastic scaling |
 | Version Control | Git, GitHub | Hosted service |
 | Planning and issue tracking | GitHub | Milestones, tasks, reviews, wikis |

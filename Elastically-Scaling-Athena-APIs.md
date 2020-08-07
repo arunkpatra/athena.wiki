@@ -10,7 +10,7 @@ To address these needs, one might consider a few approaches:
 
 ## Fully Managed Auto scaling
 
-A solution like ELastic Beanstalk from Amazon may be considered. The number of nodes may thus scale elastically while guaranteeing a minumum number of nodes are load balanced. Its a compact stack that has a pretty low barrier to entry. It is desirable where one has a relatively low number of microservices.
+A solution like Elastic Beanstalk from Amazon may be considered. The number of nodes may thus scale elastically while guaranteeing a minimum number of nodes are load balanced. It's a compact stack that has a pretty low barrier to entry. It is desirable where one has a relatively low number of microservices.
 
 ## Kubernetes based container orchestration and Service Mesh technologies
 
